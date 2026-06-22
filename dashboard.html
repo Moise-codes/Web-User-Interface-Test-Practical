@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Cloud3 Dashboard</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<!-- Mobile Menu Toggle -->
+<button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+</button>
+
+<div class="dashboard-layout">
+    
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="logo-container">
+            <!-- Custom SVG Logo matching the image -->
+            <div class="logo-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.5 19H9C5.68629 19 3 16.3137 3 13C3 9.8936 5.34675 7.36546 8.42333 7.02698C8.81156 3.56788 11.7471 1 15.2222 1C18.9824 1 22 4.0176 22 7.75C22 7.89338 21.9898 8.03464 21.97 8.17325C23.142 9.2131 23.8662 10.7233 23.8662 12.375C23.8662 16.133 21.0333 19 17.5 19Z" fill="white"/>
+                </svg>
+            </div>
+            <span class="brand-name">Cloud3</span>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#" class="nav-item active">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="14" width="7" height="7"></rect>
+                    <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+                <span>Dashboard</span>
+            </a>
+            <a href="#" class="nav-item">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="18" cy="5" r="3"></circle>
+                    <circle cx="6" cy="12" r="3"></circle>
+                    <circle cx="18" cy="19" r="3"></circle>
+                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+                <span>Shared</span>
+            </a>
+            <a href="#" class="nav-item">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                <span>Starred</span>
+            </a>
+            <a href="#" class="nav-item">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="3 6 5 6 21 6"></polyline>
+                    <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                </svg>
+                <span>Deleted</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <button class="collapse-btn" id="collapseBtn">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M11 17l-5-5 5-5M18 17l-5-5 5-5"></path>
+                </svg>
+                <span>Collapse</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        
+        <!-- HEADER -->
+        <header class="top-header">
+            <div class="search-bar">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="#808191" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="text" placeholder="Search">
+            </div>
+
+            <div class="header-actions">
+                <button class="icon-btn filter-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="4" y1="21" x2="4" y2="14"></line>
+                        <line x1="4" y1="10" x2="4" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12" y2="3"></line>
+                        <line x1="20" y1="21" x2="20" y2="16"></line>
+                        <line x1="20" y1="12" x2="20" y2="3"></line>
+                        <line x1="1" y1="14" x2="7" y2="14"></line>
+                        <line x1="9" y1="8" x2="15" y2="8"></line>
+                        <line x1="17" y1="16" x2="23" y2="16"></line>
+                    </svg>
+                </button>
+
+                <div class="profile-menu">
+                    <img src="robertfox.jpg" alt="Robert Fox" class="avatar" onerror="this.src='https://via.placeholder.com/36x36?text=RF'">
+                    <div class="profile-info">
+                        <span class="user-name">Robert Fox</span>
+                        <span class="user-email">robert@mail.com</span>
+                    </div>
+                    <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="#808191" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </div>
+            </div>
+        </header>
+
+        <!-- DASHBOARD BODY -->
+        <div class="content-grid">
+            
+            <!-- LEFT COLUMN -->
+            <div class="left-column">
+                
+                <h2 class="section-title">Category</h2>
+                <div class="category-grid">
+                    <div class="category-card">
+                        <div class="cat-icon icon-purple">
+                            <svg viewBox="0 0 24 24" fill="#6C5DD3"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                        </div>
+                        <h3>Images</h3>
+                        <p>437 files</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="cat-icon icon-blue">
+                            <svg viewBox="0 0 24 24" fill="#4FACFE"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+                        </div>
+                        <h3>Documents</h3>
+                        <p>212 files</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="cat-icon icon-yellow">
+                            <svg viewBox="0 0 24 24" fill="#FFD166"><path d="M12 3v9.28c-.47-.17-.97-.28-1.5-.28C8.01 12 6 14.01 6 16.5S8.01 21 10.5 21c2.31 0 4.2-1.75 4.45-4H15V6h4V3h-7z"/></svg>
+                        </div>
+                        <h3>Audio</h3>
+                        <p>98 files</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="cat-icon icon-green">
+                            <svg viewBox="0 0 24 24" fill="#06D6A0"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+                        </div>
+                        <h3>Videos</h3>
+                        <p>560 files</p>
+                    </div>
+                </div>
+
+                <h2 class="section-title">Recent</h2>
+                <div class="file-list">
+                    <div class="file-item">
+                        <div class="file-icon icon-blue">
+                            <svg viewBox="0 0 24 24" fill="#4FACFE"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+                        </div>
+                        <div class="file-info">
+                            <h4>My Report.docx</h4>
+                            <span>DOCX File</span>
+                        </div>
+                        <span class="file-size">7 MB</span>
+                        <button class="more-btn">•••</button>
+                    </div>
+                    <div class="file-item">
+                        <div class="file-icon icon-yellow">
+                            <svg viewBox="0 0 24 24" fill="#FFD166"><path d="M12 3v9.28c-.47-.17-.97-.28-1.5-.28C8.01 12 6 14.01 6 16.5S8.01 21 10.5 21c2.31 0 4.2-1.75 4.45-4H15V6h4V3h-7z"/></svg>
+                        </div>
+                        <div class="file-info">
+                            <h4>Backsound.mp3</h4>
+                            <span>MP3 File</span>
+                        </div>
+                        <span class="file-size">7 MB</span>
+                        <button class="more-btn">•••</button>
+                    </div>
+                    <div class="file-item">
+                        <div class="file-icon icon-purple">
+                            <svg viewBox="0 0 24 24" fill="#6C5DD3"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+                        </div>
+                        <div class="file-info">
+                            <h4>Artboard-1.png</h4>
+                            <span>PNG File</span>
+                        </div>
+                        <span class="file-size">7 MB</span>
+                        <button class="more-btn">•••</button>
+                    </div>
+                    <div class="file-item">
+                        <div class="file-icon icon-green">
+                            <svg viewBox="0 0 24 24" fill="#06D6A0"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+                        </div>
+                        <div class="file-info">
+                            <h4>Final Present.mp4</h4>
+                            <span>MP4 File</span>
+                        </div>
+                        <span class="file-size">7 MB</span>
+                        <button class="more-btn">•••</button>
+                    </div>
+                     <div class="file-item">
+                        <div class="file-icon icon-orange">
+                            <svg viewBox="0 0 24 24" fill="#FF9F43"><path d="M20 6h-8l-2-2H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H4V8h16v10z"/></svg>
+                        </div>
+                        <div class="file-info">
+                            <h4>Work</h4>
+                            <span>Folder</span>
+                        </div>
+                        <span class="file-size">7 MB</span>
+                        <button class="more-btn">•••</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDEBAR -->
+            <div class="right-column">
+                <button class="btn-primary">Add new +</button>
+                
+                <div class="storage-card">
+                    <div class="chart-container">
+                        <!-- CSS Conic Gradient Chart -->
+                        <div class="donut-chart" style="background: conic-gradient(#6C5DD3 0% 25%, #F0F4FF 25% 100%);">
+                            <div class="donut-hole"></div>
+                        </div>
+                        <div class="chart-label">25%<br><span>used</span></div>
+                    </div>
+                    <div class="storage-details">
+                        <h3>769 GB / 1 TB</h3>
+                        <p>Available storage</p>
+                    </div>
+                </div>
+
+                <div class="premium-card">
+                    <div class="premium-icon">
+                        <svg viewBox="0 0 24 24" fill="white" width="30" height="30">
+                            <path d="M20 6h-8l-2-2H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 12h-2v-2h2v2zm0-4h-2v-2h2v2zm0-4h-2V8h2v2zm6 4h-2v-2h2v2zm0 4h-2v-2h2v2z"/>
+                        </svg>
+                    </div>
+                    <h3>Go Premium</h3>
+                    <p>Upgrade space now and get a 15% discount</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+</div>
+
+<script>
+    // Mobile menu toggle functionality
+    const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+    const sidebar = document.getElementById('sidebar');
+    
+    if (mobileMenuToggle && sidebar) {
+        mobileMenuToggle.addEventListener('click', function() {
+            sidebar.classList.toggle('mobile-open');
+            document.body.style.overflow = sidebar.classList.contains('mobile-open') ? 'hidden' : '';
+        });
+        
+        // Close sidebar when clicking outside on mobile
+        document.addEventListener('click', function(event) {
+            const isClickInsideSidebar = sidebar.contains(event.target);
+            const isClickOnToggle = mobileMenuToggle.contains(event.target);
+            
+            if (!isClickInsideSidebar && !isClickOnToggle && sidebar.classList.contains('mobile-open')) {
+                sidebar.classList.remove('mobile-open');
+                document.body.style.overflow = '';
+            }
+        });
+    }
+    
+    // Collapse sidebar functionality
+    const collapseBtn = document.getElementById('collapseBtn');
+    if (collapseBtn) {
+        collapseBtn.addEventListener('click', function() {
+            document.body.classList.toggle('sidebar-collapsed');
+            sidebar.classList.toggle('collapsed');
+            
+            // Store preference in localStorage
+            const isCollapsed = document.body.classList.contains('sidebar-collapsed');
+            localStorage.setItem('cloud3SidebarCollapsed', isCollapsed);
+        });
+        
+        // Restore sidebar state from localStorage
+        const savedState = localStorage.getItem('cloud3SidebarCollapsed');
+        if (savedState === 'true') {
+            document.body.classList.add('sidebar-collapsed');
+            sidebar.classList.add('collapsed');
+        }
+    }
+    
+    // Active nav item handling
+    const navItems = document.querySelectorAll('.nav-item');
+    navItems.forEach(item => {
+        item.addEventListener('click', function(e) {
+            e.preventDefault();
+            navItems.forEach(nav => nav.classList.remove('active'));
+            this.classList.add('active');
+        });
+    });
+    
+    // Handle window resize - reset mobile menu state
+    let resizeTimer;
+    window.addEventListener('resize', function() {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function() {
+            if (window.innerWidth > 600) {
+                sidebar.classList.remove('mobile-open');
+                document.body.style.overflow = '';
+            }
+        }, 250);
+    });
+</script>
+
+</body>
+</html>
